@@ -41,7 +41,7 @@ Host: Recife, PE
 Kernel: Ciência da Computação @ CESAR School
 Shell: python3, C / node
 
-Projects: 9
+Projects: 8
 </pre>
 <img src="dance.gif" width="200">
 </td>
