@@ -99,8 +99,6 @@ Projects: 8
 
 **FitPlanner** → [`github.com/thelimacosta/PROJETO-FP`](https://github.com/thelimacosta/PROJETO-FP)
 
-**DJANGO** → [`github.com/thelimacosta/DJANGO`](https://github.com/thelimacosta/DJANGO)
-
 **Esg-Simulator** → [`github.com/CorreiazinhoW/ESG-Simulator`](https://github.com/CorreiazinhoW/ESG-Simulator)
 
 **Pizzalign** → [`github.com/thelimacosta/pizzalign`](https://github.com/thelimacosta/pizzalign)
