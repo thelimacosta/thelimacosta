@@ -107,7 +107,7 @@ Projects: 9
 
 **ARCHV** → [`github.com/thelimacosta/ARCHV`](https://github.com/thelimacosta/ARCHV)
 
-**THREAT-LEDGER** -> [`https://github.com/thelimacosta/THREAT-LEDGER`](https://github.com/thelimacosta/THREAT-LEDGER)
+**THREAT-LEDGER** → [`https://github.com/thelimacosta/THREAT-LEDGER`](https://github.com/thelimacosta/THREAT-LEDGER)
 
 ---
 ![Metrics](https://komarev.com/ghpvc/?username=thelimacosta&color=007acc&label=METRICS&style=for-the-badge)
