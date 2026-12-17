@@ -93,21 +93,17 @@ Projects: 7
 
 **SecOps-LAB** → [`github.com/thelimacosta/SecOps-LAB`](https://github.com/thelimacosta/SecOps-LAB)
 
+**THREAT-LEDGER** → [`https://github.com/thelimacosta/THREAT-LEDGER`](https://github.com/thelimacosta/THREAT-LEDGER)
+
 **Stitch** → [`github.com/LopesLuna/Projeto-2`](https://github.com/LopesLuna/Projeto-2)
 
 **Fuga Vulcânica** → [`https://github.com/annabetelisboa/Fuga-vulcanica`](https://github.com/annabetelisboa/Fuga-vulcanica) · [Artigo Científico](https://www.linkedin.com/feed/update/urn:li:activity:7487575368267120640/)
-
-**FitPlanner** → [`github.com/thelimacosta/PROJETO-FP`](https://github.com/thelimacosta/PROJETO-FP)
-
-**Esg-Simulator** → [`github.com/CorreiazinhoW/ESG-Simulator`](https://github.com/CorreiazinhoW/ESG-Simulator)
 
 **Pizzalign** → [`github.com/thelimacosta/pizzalign`](https://github.com/thelimacosta/pizzalign)
 
 **DEDUTIVO** → [`github.com/thelimacosta/DEDUTIVO`](https://github.com/thelimacosta/DEDUTIVO)
 
 **ARCHV** → [`github.com/thelimacosta/ARCHV`](https://github.com/thelimacosta/ARCHV)
-
-**THREAT-LEDGER** → [`https://github.com/thelimacosta/THREAT-LEDGER`](https://github.com/thelimacosta/THREAT-LEDGER)
 
 ---
 ![Metrics](https://komarev.com/ghpvc/?username=thelimacosta&color=007acc&label=METRICS&style=for-the-badge)
